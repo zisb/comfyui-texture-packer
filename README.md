@@ -4,6 +4,9 @@ A ComfyUI custom node that converts RGBA-style assets into fully solid RGB textu
 
 Intended for **foliage, grass, decals, and cutout assets** to prevent edge halos and mipmap bleeding in game engines.
 
+<img width="1304" height="607" alt="{1CF15327-E180-45AA-BC6A-25EF5AE841F2}" src="https://github.com/user-attachments/assets/26cbed17-2afb-4453-91b3-4f3b92ca2f9a" />
+
+
 ## The Problem
 
 When working with alpha-cutout textures in game engines, the RGB data in transparent areas can cause visible artifacts:
